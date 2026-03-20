@@ -881,16 +881,6 @@ For issues, questions, or contributions:
 3. Verify AWS credentials and permissions
 4. Check S3 bucket structure and Redshift connectivity
 
-## 📄 License
-
-[Add your license here]
-
-## 📞 Contact
-
-**Project Owner**: Airflow Data Engineering Team
-
----
-
 **Last Updated**: March 2024  
 **Version**: 1.0  
 **Airflow Version**: 2.0+  
